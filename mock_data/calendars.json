@@ -1,0 +1,8 @@
+{
+  "holidays": ["2026-03-03", "2026-03-19"],
+  "jobs": [
+    {"job_id": "JOB001", "name": "ETL_DIARIO", "skip_weekends": true, "skip_holidays": true},
+    {"job_id": "JOB002", "name": "BACKUP_NOTURNO", "skip_weekends": false, "skip_holidays": false},
+    {"job_id": "JOB003", "name": "RELATORIO_SEMANAL", "skip_weekends": true, "skip_holidays": true}
+  ]
+}
